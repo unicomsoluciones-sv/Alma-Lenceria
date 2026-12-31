@@ -16,33 +16,41 @@
 <link rel="icon" href="data:,">
 
 <link rel="stylesheet" href="assets/tienda.css">
+<link rel="stylesheet" href="assets/tienda-moderno.css">
 
 
 
 <meta name="generator" content="unicom-tienda">
 </head>
-<body>
-<header class="top">
+<body class="moderno">
+<header class="top mod-top">
   <a class="marca" href="./" style="--ico:40px;--nom:1"><span>Tienda</span></a>
-  <button class="btn carrito" data-accion="carrito" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg><b id="carrito-n" hidden>0</b></button>
+  <nav class="mod-nav" aria-label="Secciones"><a href="./">Inicio</a><a href="./#catalogo">Catálogo</a><a href="./#ubicacion">Ubicación</a></nav>
+  <div class="mod-acc">
+    <button class="btn icono" data-accion="buscar" aria-label="Buscar productos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="btn mod-wa" href="https://wa.me/3755668062" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="btn carrito" data-accion="carrito" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg><b id="carrito-n" hidden>0</b></button>
+  </div>
 </header>
-<main class="wrap" id="catalogo">
+<span id="inicio"></span><main class="wrap mod-main" id="catalogo">
   
   <section class="banda-ofertas" id="banda-ofertas" hidden><div><b>🏷 Ofertas</b> <span id="banda-ofertas-txt"></span></div><button class="btn" type="button" data-accion="ver-ofertas">Ver ofertas</button></section>
-  <div class="barra"><input id="q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off"></div>
-  
+  <h2 class="mod-titulo">Catálogo</h2>
+  <div class="mod-filtros">
+    <input id="q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off">
+    <select id="cat-sel" aria-label="Categoría"><option value="">Todas las categorías</option><option value="__ofertas" hidden>🏷 Ofertas</option></select>
+    <button class="cat cat-ofertas" type="button" data-c="" data-ofertas="1" aria-pressed="false" hidden>🏷 Ofertas</button>
+  </div>
   <p class="vacio">Todavía no hay productos publicados.</p>
   <p class="vacio" id="sin-resultados" hidden>No encontramos productos con esa búsqueda.</p>
-  <div class="pie" style="padding-bottom:0"><button class="btn" data-accion="compartir-tienda">Compartir esta tienda</button></div>
 </main>
 
-<footer class="pie">
-  
-  
-  
-  
-  
-  <div id="actualizado" style="opacity:.75;font-size:12px"></div>
+<footer class="mod-pie" id="ubicacion">
+  <div class="mod-pie-in">
+    <div><div class="marca pie-marca" style="--ico:48px;--nom:1"><span>Tienda</span></div></div>
+    <div></div>
+    <div><a class="mod-btn" href="https://wa.me/3755668062" target="_blank" rel="noopener">Consultar por WhatsApp</a><p id="actualizado" style="opacity:.75;font-size:12px"></p></div>
+  </div>
 </footer>
 <div class="velo" id="velo" data-accion="cerrar"></div>
 <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
@@ -50,7 +58,7 @@
   <div class="cuerpo" id="panel-cuerpo"></div>
   <footer id="panel-pie"></footer>
 </aside>
-<script type="application/json" id="datos">{"ofertas":[],"horarioOfertas":{"activo":false,"desde":"","hasta":""},"base":"https://unicomsoluciones-sv.github.io/Alma-Lenceria","modo":"estatico","urlProducto":"https://unicomsoluciones-sv.github.io/Alma-Lenceria/p/{id}/","urlTienda":"https://unicomsoluciones-sv.github.io/Alma-Lenceria/","estado":"estado.json","nombre":"Tienda","whatsapp":"","catalogos":[],"productos":{}}</script>
+<script type="application/json" id="datos">{"ofertas":[],"horarioOfertas":{"activo":false,"desde":"","hasta":""},"base":"https://unicomsoluciones-sv.github.io/Alma-Lenceria","modo":"estatico","urlProducto":"https://unicomsoluciones-sv.github.io/Alma-Lenceria/p/{id}/","urlTienda":"https://unicomsoluciones-sv.github.io/Alma-Lenceria/","estado":"estado.json","nombre":"Tienda","whatsapp":"3755668062","catalogos":[],"productos":{}}</script>
 <script src="assets/ofertas.js" defer></script>
 <script src="assets/tienda.js" defer></script>
 </body>
